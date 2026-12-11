@@ -77,11 +77,13 @@ First release: karigar, vyapari, hazri, maal, kharcha, munafa, PDF challan aur W
 
 **Category:** Business  **Tags:** Business, Accounting
 
-**Privacy policy URL** (PR merge hone ke baad chalega):
+**Privacy policy URL** (live, 11 Dec 2026):
 
 ```
-https://shahnawazzafarsiddiquee-bit.github.io/KarkhanaManager-/privacy.html
+https://brothercreation.netlify.app/privacy-karkhana-manager.html
 ```
+
+Backup: https://shahnawazzafarsiddiquee-bit.github.io/KarkhanaManager-/privacy.html
 
 **Contact details** (Store settings → Store listing contact details): Email `mh66152@gmail.com`, Phone `+91 78610 22592`
 
